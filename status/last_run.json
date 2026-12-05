@@ -1,7 +1,9 @@
 {
- "run": "2026-12-04T18:00+09:00",
+ "run": "2026-12-05T16:08+09:00",
  "live": true,
  "results": {
-  "2026-12-04_0900_mythsen.json#1": "published 18145381378618254"
+  "2026-12-05_1600_dongyang.json#1": "published 18397092931238151",
+  "2026-12-05_1600_fresco.json#1": "published 17970207426211705",
+  "2026-12-05_1600_tken.json#1": "FAIL: HTTP 400: {\"error\":{\"message\":\"Only photo or video can be accepted as media type.\",\"code\":9004,\"type\":\"OAuthException\",\"error_subcode\":2207052,\"is_transient\":false,\"error_user_msg\":\"이 URI에서 미디어를 가져올 수 없습니다. https://cdn.jsdelivr.net/gh/nonojin99/textbook_cards@4fef4f7ce06a25eb96ad62a43a681e79492014ae"
  }
 }
