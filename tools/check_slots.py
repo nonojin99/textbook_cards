@@ -14,6 +14,9 @@ OFF_SCHEDULE = {
     "2026-11-30_2000_why.json": "런칭 목차(월요일 동시 오픈) — 인스타 앱에서 수동 게시·고정 완료, publish/.done.json 에 already 처리",
     "2026-12-02_0900_mythsen.json": "12-01 예약 실행 누락분 이월(GitHub 예약 실행 지연)",
     "2026-12-02_2000_fresco.json": "12-01 예약 실행 누락분 이월(GitHub 예약 실행 지연)",
+    "2026-12-05_1600_tken.json": "12-03 예약 실행 누락분 이월(GitHub 예약 실행 지연)",
+    "2026-12-05_1600_dongyang.json": "12-03 예약 실행 누락분 이월(GitHub 예약 실행 지연)",
+    "2026-12-05_1600_fresco.json": "12-04 예약 실행 누락분 이월(GitHub 예약 실행 지연)",
 }
 MEDIA = {".jpg", ".mp4"}   # publish_slots.py 와 같은 조건(숫자 이름 + jpg/mp4)
 NAME = re.compile(r"^(\d{4}-\d{2}-\d{2})_(\d{4})_([a-z]+)\.json$")
