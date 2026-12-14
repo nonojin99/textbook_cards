@@ -36,5 +36,5 @@
  "2026-12-13_0900_dongyang.json#1": "published 17920274199664862",
  "2026-12-13_0900_why.json#1": "published 18147186358719816",
  "2026-12-13_0905_why.json#1": "published 17942744073122429",
- "2026-12-14_0900_tken.json#1": "failed: HTTP 400: {\"error\":{\"message\":\"Media ID is not available\",\"code\":9007,\"type\":\"OAuthException\",\"error_subcode\":2207027,\"is_transient\":false,\"error_user_msg\":\"아직 준비가 완료되지 않아 미디어를 게시할 수 없습니다. 잠시만 기다려주세요\""
+ "2026-12-14_0900_tken.json#1": "published 18155154658551955"
 }
