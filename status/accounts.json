@@ -1,12 +1,12 @@
 {
- "checked": "2026-12-08T16:58+09:00",
+ "checked": "2026-12-16T01:20+09:00",
  "accounts": {
   "dongyang": {
    "expect": "dongyang.cards",
    "ok": true,
    "username": "dongyang.cards",
    "api": "graph.facebook.com",
-   "quota": 1
+   "quota": 0
   },
   "fresco": {
    "expect": "fresco.myth",
@@ -34,7 +34,7 @@
    "ok": true,
    "username": "myths.illustrated",
    "api": "graph.facebook.com",
-   "quota": 1
+   "quota": 0
   }
  }
 }
