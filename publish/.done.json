@@ -40,5 +40,6 @@
  "2026-12-14_2000_dongyang.json#1": "published 18116716079176636",
  "2026-12-15_0900_mythsen.json#1": "published (confirmed after 403)",
  "2026-12-15_2000_fresco.json#1": "published (confirmed after 403)",
- "2026-12-16_2000_why.json#1": "published 17977944192198124"
+ "2026-12-16_2000_why.json#1": "published 17977944192198124",
+ "2026-12-17_0900_tken.json#1": "failed: HTTP 400: {\"error\":{\"message\":\"Only photo or video can be accepted as media type.\",\"code\":9004,\"type\":\"OAuthException\",\"error_subcode\":2207052,\"is_transient\":false,\"error_user_msg\":\"이 URI에서 미디어를 가져올 수"
 }
