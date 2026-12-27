@@ -1,0 +1,35 @@
+{
+ "requests": [
+  {
+   "account": "tken",
+   "kind": "image",
+   "media": "cards/2027-02-01_tken/1",
+   "caption": "captions/2027-02-01_tken_1.txt"
+  },
+  {
+   "account": "tken",
+   "kind": "image",
+   "media": "cards/2027-02-01_tken/2_2-3-03",
+   "caption": "captions/2027-02-01_tken_2.txt"
+  },
+  {
+   "account": "tken",
+   "kind": "image",
+   "media": "cards/2027-02-01_tken/3_3-3-02",
+   "caption": "captions/2027-02-01_tken_3.txt"
+  },
+  {
+   "account": "tken",
+   "kind": "image",
+   "media": "cards/2027-02-01_tken/4_4-3-01",
+   "caption": "captions/2027-02-01_tken_4.txt"
+  },
+  {
+   "account": "tken",
+   "kind": "carousel",
+   "media": "cards/2027-02-01_tken/5_5-19",
+   "caption": "captions/2027-02-01_tken_5.txt"
+  }
+ ],
+ "note": "threekingdoms.illustrated 2027-02-01"
+}

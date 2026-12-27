@@ -1,0 +1,11 @@
+{
+ "requests": [
+  {
+   "account": "tken",
+   "kind": "carousel",
+   "media": "cards/2027-02-22_tken/1_1-25",
+   "caption": "captions/2027-02-22_tken_1.txt"
+  }
+ ],
+ "note": "threekingdoms.illustrated 2027-02-22"
+}

@@ -1,0 +1,35 @@
+{
+ "requests": [
+  {
+   "account": "mythsen",
+   "kind": "image",
+   "media": "cards/2027-02-02_mythsen/1",
+   "caption": "captions/2027-02-02_mythsen_1.txt"
+  },
+  {
+   "account": "mythsen",
+   "kind": "image",
+   "media": "cards/2027-02-02_mythsen/2_2-3-03",
+   "caption": "captions/2027-02-02_mythsen_2.txt"
+  },
+  {
+   "account": "mythsen",
+   "kind": "image",
+   "media": "cards/2027-02-02_mythsen/3_3-3-02",
+   "caption": "captions/2027-02-02_mythsen_3.txt"
+  },
+  {
+   "account": "mythsen",
+   "kind": "image",
+   "media": "cards/2027-02-02_mythsen/4_4-3-01",
+   "caption": "captions/2027-02-02_mythsen_4.txt"
+  },
+  {
+   "account": "mythsen",
+   "kind": "carousel",
+   "media": "cards/2027-02-02_mythsen/5_5-19",
+   "caption": "captions/2027-02-02_mythsen_5.txt"
+  }
+ ],
+ "note": "myths.illustrated 2027-02-02"
+}

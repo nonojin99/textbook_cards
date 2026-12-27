@@ -1,0 +1,11 @@
+{
+ "requests": [
+  {
+   "account": "why",
+   "kind": "carousel",
+   "media": "cards/2027-02-27_why/1_1-12",
+   "caption": "captions/2027-02-27_why_1.txt"
+  }
+ ],
+ "note": "why.middleschool 2027-02-27"
+}

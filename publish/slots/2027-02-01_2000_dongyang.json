@@ -1,0 +1,35 @@
+{
+ "requests": [
+  {
+   "account": "dongyang",
+   "kind": "image",
+   "media": "cards/2027-02-01_dongyang/1",
+   "caption": "captions/2027-02-01_dongyang_1.txt"
+  },
+  {
+   "account": "dongyang",
+   "kind": "image",
+   "media": "cards/2027-02-01_dongyang/2_2-3-03",
+   "caption": "captions/2027-02-01_dongyang_2.txt"
+  },
+  {
+   "account": "dongyang",
+   "kind": "image",
+   "media": "cards/2027-02-01_dongyang/3_3-3-02",
+   "caption": "captions/2027-02-01_dongyang_3.txt"
+  },
+  {
+   "account": "dongyang",
+   "kind": "image",
+   "media": "cards/2027-02-01_dongyang/4_4-3-01",
+   "caption": "captions/2027-02-01_dongyang_4.txt"
+  },
+  {
+   "account": "dongyang",
+   "kind": "carousel",
+   "media": "cards/2027-02-01_dongyang/5_5-19",
+   "caption": "captions/2027-02-01_dongyang_5.txt"
+  }
+ ],
+ "note": "dongyang.cards 2027-02-01"
+}
