@@ -1,0 +1,17 @@
+{
+ "requests": [
+  {
+   "account": "dongyang",
+   "kind": "carousel",
+   "media": "cards/2027-01-28_dongyang/1_1-18",
+   "caption": "captions/2027-01-28_dongyang_1.txt"
+  },
+  {
+   "account": "dongyang",
+   "kind": "image",
+   "media": "cards/2027-01-28_dongyang/2_2-2",
+   "caption": "captions/2027-01-28_dongyang_2.txt"
+  }
+ ],
+ "note": "dongyang.cards 2027-01-28"
+}
