@@ -1,0 +1,17 @@
+{
+ "requests": [
+  {
+   "account": "tken",
+   "kind": "carousel",
+   "media": "cards/2027-03-04_tken/1_1-28",
+   "caption": "captions/2027-03-04_tken_1.txt"
+  },
+  {
+   "account": "tken",
+   "kind": "image",
+   "media": "cards/2027-03-04_tken/2_2-3",
+   "caption": "captions/2027-03-04_tken_2.txt"
+  }
+ ],
+ "note": "threekingdoms.illustrated 2027-03-04"
+}

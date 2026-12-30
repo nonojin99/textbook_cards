@@ -1,0 +1,11 @@
+{
+ "requests": [
+  {
+   "account": "mythsen",
+   "kind": "carousel",
+   "media": "cards/2027-03-02_mythsen/1_1-27",
+   "caption": "captions/2027-03-02_mythsen_1.txt"
+  }
+ ],
+ "note": "myths.illustrated 2027-03-02"
+}
